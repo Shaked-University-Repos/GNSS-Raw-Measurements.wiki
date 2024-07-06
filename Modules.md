@@ -39,3 +39,18 @@ A React-based web application for visualizing GNSS data.
 - `android_adb_utils.py`: Utility functions for interacting with Android devices using adb.
 - `constants.py`: Defines constants used across multiple modules.
 - `ephemeris_manager.py`: Manages ephemeris data for satellite position calculations.
+
+# Data Directory:
+This directory contains GNSS log files categorized into good recordings and spoof recordings.
+
+- Good Recordings:
+ - gnss_log_2024_04_13_19_51_17.txt
+ - gnss_log_2024_04_13_19_52_00.txt
+ - gnss_log_2024_04_13_19_53_33.txt
+- Spoof Recordings:
+ - Beirut.txt
+ - Beirut2.txt
+ - Cairo.txt
+
+# Android Platform Tools Directory:
+This directory contains tools for connecting Android devices to a PC to record live GNSS data.
