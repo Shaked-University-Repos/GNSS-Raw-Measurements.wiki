@@ -1,1 +1,0 @@
-The GNSS-Raw-Measurements project focuses on processing raw GNSS data to calculate real-time positions using efficient and accurate algorithms. The project includes functionalities such as satellite filtering by constellation and signal strength, identification of "false" satellites, and disturbance detection.
