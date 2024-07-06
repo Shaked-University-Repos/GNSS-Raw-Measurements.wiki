@@ -6,6 +6,6 @@ Welcome to the GNSS-Raw-Measurements project wiki! This project involves the pro
 - [How to Run](https://github.com/20shaked20/GNSS-Raw-Measurements/wiki/How-To-Run)
 - > [Running gnss_processing.py](https://github.com/20shaked20/GNSS-Raw-Measurements/wiki/How-To-Run#running-gnss_processingpy)
 - > [Running live_gnss_processing.py](https://github.com/20shaked20/GNSS-Raw-Measurements/wiki/How-To-Run#running-live_gnss_processingpy)
-- > [Running the UI](https://github.com/20shaked20/GNSS-Raw-Measurements/wiki/_new#running-the-ui)
+- > [Running the UI](https://github.com/20shaked20/GNSS-Raw-Measurements/wiki/How-To-Run#running-the-ui)
 - [Previous Works](https://github.com/20shaked20/GNSS-Raw-Measurements/wiki/_new#previous-works)
 - [References](https://github.com/20shaked20/GNSS-Raw-Measurements/wiki/_new#references)
