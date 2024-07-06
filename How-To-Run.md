@@ -18,7 +18,7 @@ source myenv/bin/activate  # Activate the virtual environment on Unix/macOS
 ```
 For Windows:
 ```
-myenv\Scripts\activate
+.\.venv\Scripts\Activate 
 ```
 * Once activated, you should see the name of your virtual environment in the terminal prompt, indicating that the environment is active.
 * Install Dependencies: With the virtual environment activated, install the necessary packages:
