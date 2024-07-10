@@ -20,3 +20,5 @@
 ![image](https://github.com/20shaked20/GNSS-Raw-Measurements/assets/93203695/f3755d62-d8ed-4a23-901e-e9427640eef9)
 
 ## KML View Page
+- In this page you can see the calculated location on a map
+![image](https://github.com/20shaked20/GNSS-Raw-Measurements/assets/93203695/b7ef7be2-5851-468a-939f-e868ef8e1c3f)
