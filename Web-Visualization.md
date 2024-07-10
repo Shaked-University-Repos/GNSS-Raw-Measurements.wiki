@@ -16,6 +16,7 @@
 ![image](https://github.com/20shaked20/GNSS-Raw-Measurements/assets/93203695/af80fd1a-793e-4e6c-aaf1-9111373adad8)
 
 ## Sat View Page
-
+- in this page you can observe the satellites view
+![image](https://github.com/20shaked20/GNSS-Raw-Measurements/assets/93203695/f3755d62-d8ed-4a23-901e-e9427640eef9)
 
 ## KML View Page
